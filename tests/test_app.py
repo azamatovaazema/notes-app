@@ -10,3 +10,4 @@ def test_not_found():
     client = app.test_client()
     resp = client.get("/unknown")
     assert resp.status_code == 404
+
