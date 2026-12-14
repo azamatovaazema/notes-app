@@ -8,6 +8,10 @@ app = Flask(__name__)
 def health():
     return jsonify(status="ok")
 
+@app.get("/ready")
+def ready():
+    return jsonify(status="ready")
+
 @app.get("/notes")
 def notes():
     with psycopg2.connect(
